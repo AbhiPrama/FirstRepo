@@ -1,0 +1,58 @@
+{
+  "1": {
+    "anatomy": "snail_spiral",
+    "name_prefix": "NeonSna",
+    "type": "herbivore",
+    "base_segments": 1,
+    "traits": { "size": 18.0, "speed": 2.2, "aggression": 0.05, "armor": 0.2, "sociability": 0.3 }
+  },
+  "2": {
+    "anatomy": "cyber_lizard",
+    "name_prefix": "VoltLiza",
+    "type": "carnivore",
+    "base_segments": 3,
+    "traits": { "size": 22.0, "speed": 2.8, "aggression": 0.45, "armor": 0.2, "sociability": 0.4 }
+  },
+  "3": {
+    "anatomy": "armored_croc",
+    "name_prefix": "SpikeCroc",
+    "type": "carnivore",
+    "base_segments": 5,
+    "traits": { "size": 28.0, "speed": 2.0, "aggression": 0.65, "armor": 0.6, "sociability": 0.2 }
+  },
+  "5": {
+    "anatomy": "plasma_raptor",
+    "name_prefix": "LaserRapt",
+    "type": "carnivore",
+    "base_segments": 4,
+    "traits": { "size": 34.0, "speed": 3.6, "aggression": 0.80, "armor": 0.3, "sociability": 0.6 }
+  },
+  "8": {
+    "anatomy": "apex_trex",
+    "name_prefix": "MechaRex",
+    "type": "carnivore",
+    "base_segments": 6,
+    "traits": { "size": 46.0, "speed": 1.8, "aggression": 0.95, "armor": 0.5, "sociability": 0.1 }
+  },
+  "13": {
+    "anatomy": "sky_glider",
+    "name_prefix": "AeroJet",
+    "type": "avian",
+    "base_segments": 2,
+    "traits": { "size": 26.0, "speed": 4.5, "aggression": 0.35, "armor": 0.1, "sociability": 0.5 }
+  },
+  "21": {
+    "anatomy": "phoenix_drone",
+    "name_prefix": "SolarWing",
+    "type": "avian",
+    "base_segments": 4,
+    "traits": { "size": 38.0, "speed": 5.2, "aggression": 0.75, "armor": 0.2, "sociability": 0.3 }
+  },
+  "34": {
+    "anatomy": "cosmic_behemoth",
+    "name_prefix": "NovaTitan",
+    "type": "carnivore",
+    "base_segments": 8,
+    "traits": { "size": 56.0, "speed": 1.2, "aggression": 0.90, "armor": 0.9, "sociability": 0.4 }
+  }
+}
