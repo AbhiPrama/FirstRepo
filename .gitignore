@@ -1,2 +1,23 @@
-__pycache__
+# Python artifacts
+__pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.envrc
+.venv/
+
+# Pygame and editor temp files
+*.tmp
+*.log
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
